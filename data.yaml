@@ -8,6 +8,6 @@ names: ['oculos-epi', 'sem_oculos']
 roboflow:
   workspace: beatrizs-workspace-7dpqj
   project: projeto_epi-oculos-fclua
-  version: 5
+  version: 6
   license: CC BY 4.0
-  url: https://universe.roboflow.com/beatrizs-workspace-7dpqj/projeto_epi-oculos-fclua/dataset/5
+  url: https://universe.roboflow.com/beatrizs-workspace-7dpqj/projeto_epi-oculos-fclua/dataset/6

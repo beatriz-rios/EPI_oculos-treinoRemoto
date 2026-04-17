@@ -1,8 +1,8 @@
 
-projeto_epi-oculos - v5 2026-04-13 9:35am
+projeto_epi-oculos - v6 2026-04-15 2:15pm
 ==============================
 
-This dataset was exported via roboflow.com on April 13, 2026 at 12:37 PM GMT
+This dataset was exported via roboflow.com on April 15, 2026 at 5:18 PM GMT
 
 Roboflow is an end-to-end computer vision platform that helps you
 * collaborate with your team on computer vision projects
@@ -17,7 +17,7 @@ visit https://github.com/roboflow/notebooks
 
 To find over 100k other datasets and pre-trained models, visit https://universe.roboflow.com
 
-The dataset includes 1281 images.
+The dataset includes 1919 images.
 Oculos-epi are annotated in YOLOv8 format.
 
 The following pre-processing was applied to each image:
